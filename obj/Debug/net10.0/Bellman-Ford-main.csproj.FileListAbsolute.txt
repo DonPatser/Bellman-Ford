@@ -12,3 +12,4 @@ C:\Users\User\Desktop\Bellman-Ford-main\obj\Debug\net10.0\refint\Bellman-Ford-ma
 C:\Users\User\Desktop\Bellman-Ford-main\obj\Debug\net10.0\Bellman-Ford-main.pdb
 C:\Users\User\Desktop\Bellman-Ford-main\obj\Debug\net10.0\Bellman-Ford-main.genruntimeconfig.cache
 C:\Users\User\Desktop\Bellman-Ford-main\obj\Debug\net10.0\ref\Bellman-Ford-main.dll
+C:\Users\User\Desktop\Bellman-Ford-main\obj\Debug\net10.0\Bellman-Ford-main.sourcelink.json

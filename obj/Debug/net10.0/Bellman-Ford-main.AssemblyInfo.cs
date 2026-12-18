@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Bellman-Ford-main")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7f33592947359b7031355e2d42bf6d03631facd2")]
 [assembly: System.Reflection.AssemblyProductAttribute("Bellman-Ford-main")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Bellman-Ford-main")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

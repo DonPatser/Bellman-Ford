@@ -1,0 +1,5 @@
+# Graphe avec noms de villes, poids décimaux et tabulations
+Paris	Lyon	4.5
+Paris	Dijon	2
+Dijon	Lyon	-1.5
+Lyon	Marseille	3.25
