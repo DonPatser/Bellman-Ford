@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Bellman-Ford-main/1.0.0": {
+        "runtime": {
+          "Bellman-Ford-main.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Bellman-Ford-main/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

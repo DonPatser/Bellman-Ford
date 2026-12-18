@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\Bellman-Ford-main\bin\Debug\net10.0\Bellman-Ford-main.exe
+C:\Users\User\Desktop\Bellman-Ford-main\bin\Debug\net10.0\Bellman-Ford-main.deps.json
+C:\Users\User\Desktop\Bellman-Ford-main\bin\Debug\net10.0\Bellman-Ford-main.runtimeconfig.json
+C:\Users\User\Desktop\Bellman-Ford-main\bin\Debug\net10.0\Bellman-Ford-main.dll
+C:\Users\User\Desktop\Bellman-Ford-main\bin\Debug\net10.0\Bellman-Ford-main.pdb
+C:\Users\User\Desktop\Bellman-Ford-main\obj\Debug\net10.0\Bellman-Ford-main.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Bellman-Ford-main\obj\Debug\net10.0\Bellman-Ford-main.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Bellman-Ford-main\obj\Debug\net10.0\Bellman-Ford-main.AssemblyInfo.cs
+C:\Users\User\Desktop\Bellman-Ford-main\obj\Debug\net10.0\Bellman-Ford-main.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Bellman-Ford-main\obj\Debug\net10.0\Bellman-Ford-main.dll
+C:\Users\User\Desktop\Bellman-Ford-main\obj\Debug\net10.0\refint\Bellman-Ford-main.dll
+C:\Users\User\Desktop\Bellman-Ford-main\obj\Debug\net10.0\Bellman-Ford-main.pdb
+C:\Users\User\Desktop\Bellman-Ford-main\obj\Debug\net10.0\Bellman-Ford-main.genruntimeconfig.cache
+C:\Users\User\Desktop\Bellman-Ford-main\obj\Debug\net10.0\ref\Bellman-Ford-main.dll
